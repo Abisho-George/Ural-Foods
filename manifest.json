@@ -1,0 +1,17 @@
+{
+  "name": "URAL FOODS — Homemade Non-Veg Pickles",
+  "short_name": "URAL FOODS",
+  "description": "Traditional homemade non-veg pickles handcrafted by a group of moms. Rooted in tradition, crafted with love.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#06334f",
+  "theme_color": "#06334f",
+  "icons": [
+    {
+      "src": "assets/logo.png",
+      "sizes": "1000x1000",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

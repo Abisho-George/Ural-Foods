@@ -1,0 +1,7 @@
+# URAL FOODS — homemade non-veg pickles
+# All crawlers welcome, including AI/answer-engine crawlers.
+
+User-agent: *
+Allow: /
+
+Sitemap: https://www.uralfoods.in/sitemap.xml
